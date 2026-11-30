@@ -481,7 +481,7 @@
   },
   {
     "id": 1169,
-    "name": "LANDI Val-de-Travers",
+    "name": "LANDI Môtiers",
     "city": "Môtiers",
     "zip": "2112",
     "street": "Rue de la Gare  14",
@@ -3673,7 +3673,7 @@
   },
   {
     "id": 1169,
-    "name": "LANDI Val-de-Travers",
+    "name": "LANDI Môtiers",
     "city": "Môtiers",
     "zip": "2112",
     "street": "Rue de la Gare  14",
@@ -6865,7 +6865,7 @@
   },
   {
     "id": 1169,
-    "name": "LANDI Val-de-Travers",
+    "name": "LANDI Môtiers",
     "city": "Môtiers",
     "zip": "2112",
     "street": "Rue de la Gare  14",
@@ -9669,7 +9669,7 @@
     "lng": 6.066926,
     "color": "Vanille",
     "product": "105796",
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 1138,
@@ -10057,7 +10057,7 @@
   },
   {
     "id": 1169,
-    "name": "LANDI Val-de-Travers",
+    "name": "LANDI Môtiers",
     "city": "Môtiers",
     "zip": "2112",
     "street": "Rue de la Gare  14",
