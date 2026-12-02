@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": 1571,
+    "name": "LANDI Veyrier",
+    "city": "Veyrier",
+    "zip": "1255",
+    "street": "Chemin des Marais 52",
+    "lat": 46.16328,
+    "lng": 6.166515,
+    "color": "Mint",
+    "old": 1,
+    "new": 0,
+    "change": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": 1138,
+    "name": "LANDI Satigny",
+    "city": "Satigny",
+    "zip": "1242",
+    "street": "Rue des Sablières 15",
+    "lat": 46.22001,
+    "lng": 6.06112,
+    "color": "Mint",
+    "old": 2,
+    "new": 0,
+    "change": -2,
+    "date": "2026-12-02"
+  },
+  {
+    "id": 1138,
+    "name": "LANDI Satigny",
+    "city": "Satigny",
+    "zip": "1242",
+    "street": "Rue des Sablières 15",
+    "lat": 46.22001,
+    "lng": 6.06112,
+    "color": "Hellblau",
+    "old": 1,
+    "new": 0,
+    "change": -1,
+    "date": "2026-12-02"
+  },
+  {
+    "id": 1571,
+    "name": "LANDI Veyrier",
+    "city": "Veyrier",
+    "zip": "1255",
+    "street": "Chemin des Marais 52",
+    "lat": 46.16328,
+    "lng": 6.166515,
+    "color": "Hellblau",
+    "old": 2,
+    "new": 0,
+    "change": -2,
+    "date": "2026-12-02"
+  }
+]
