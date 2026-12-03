@@ -40,5 +40,33 @@
     "new": 11,
     "change": 4,
     "date": "2026-12-03"
+  },
+  {
+    "id": 1564,
+    "name": "LANDI Zweisimmen",
+    "city": "Zweisimmen",
+    "zip": "3770",
+    "street": "Thunstrasse  29H",
+    "lat": 46.559279,
+    "lng": 7.37425,
+    "color": "Mint",
+    "old": 0,
+    "new": 1,
+    "change": 1,
+    "date": "2026-12-03"
+  },
+  {
+    "id": 1564,
+    "name": "LANDI Zweisimmen",
+    "city": "Zweisimmen",
+    "zip": "3770",
+    "street": "Thunstrasse  29H",
+    "lat": 46.559279,
+    "lng": 7.37425,
+    "color": "Dunkelblau",
+    "old": 2,
+    "new": 3,
+    "change": 1,
+    "date": "2026-12-03"
   }
 ]
