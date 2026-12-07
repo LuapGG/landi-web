@@ -549,7 +549,7 @@
     "lng": 7.08336,
     "color": "Hellblau",
     "product": "105793",
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 1174,
@@ -753,7 +753,7 @@
     "lng": 7.56837,
     "color": "Hellblau",
     "product": "105793",
-    "stock": 5
+    "stock": 35
   },
   {
     "id": 1191,

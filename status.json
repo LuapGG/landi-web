@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-12-06T22:37:58.027703+00:00",
-  "retrieval_date": "2026-12-06",
+  "retrieved_at": "2026-12-07T22:33:28.389348+00:00",
+  "retrieval_date": "2026-12-07",
   "stores": 270,
   "stock_entries": 1064,
-  "total_stock": 885,
+  "total_stock": 914,
   "previous_day_total": 885,
-  "change_from_previous_day": 0
+  "change_from_previous_day": 29
 }
