@@ -3693,7 +3693,7 @@
     "lng": 6.780704,
     "color": "Dunkelblau",
     "product": "105794",
-    "stock": 5
+    "stock": 0
   },
   {
     "id": 1171,
@@ -6537,7 +6537,7 @@
     "lng": 6.506952,
     "color": "Mint",
     "product": "105795",
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 1142,
@@ -6885,7 +6885,7 @@
     "lng": 6.780704,
     "color": "Mint",
     "product": "105795",
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 1171,
@@ -9729,7 +9729,7 @@
     "lng": 6.506952,
     "color": "Vanille",
     "product": "105796",
-    "stock": 4
+    "stock": 0
   },
   {
     "id": 1142,
@@ -10845,7 +10845,7 @@
     "lng": 7.284593,
     "color": "Vanille",
     "product": "105796",
-    "stock": 10
+    "stock": 9
   },
   {
     "id": 1573,
