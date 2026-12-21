@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": 1157,
+    "name": "LANDI Plaffeien",
+    "city": "Plaffeien",
+    "zip": "1716",
+    "street": "Obere Matta 20",
+    "lat": 46.739462,
+    "lng": 7.290264,
+    "color": "Mint",
+    "old": 1,
+    "new": 0,
+    "change": -1,
+    "date": "2026-12-21"
+  },
+  {
+    "id": 1616,
+    "name": "LANDI Conthey",
+    "city": "Conthey",
+    "zip": "1964",
+    "street": "Route des Rottes 3",
+    "lat": 46.22241,
+    "lng": 7.29774,
+    "color": "Vanille",
+    "old": 1,
+    "new": 0,
+    "change": -1,
+    "date": "2026-12-21"
+  },
+  {
+    "id": 1616,
+    "name": "LANDI Conthey",
+    "city": "Conthey",
+    "zip": "1964",
+    "street": "Route des Rottes 3",
+    "lat": 46.22241,
+    "lng": 7.29774,
+    "color": "Hellblau",
+    "old": 2,
+    "new": 0,
+    "change": -2,
+    "date": "2026-12-21"
+  }
+]

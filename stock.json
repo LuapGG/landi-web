@@ -441,7 +441,7 @@
     "lng": 7.29774,
     "color": "Hellblau",
     "product": "105793",
-    "stock": 2
+    "stock": 0
   },
   {
     "id": 1166,
@@ -6729,7 +6729,7 @@
     "lng": 7.290264,
     "color": "Mint",
     "product": "105795",
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 1362,
@@ -10017,7 +10017,7 @@
     "lng": 7.29774,
     "color": "Vanille",
     "product": "105796",
-    "stock": 1
+    "stock": 0
   },
   {
     "id": 1166,
